@@ -1,0 +1,18 @@
+\usepackage{fvextra}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{breaklines,breakanywhere,commandchars=\\\{\}}
+\fvset{breaklines=true,breakanywhere=true}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+\setlength{\parskip}{0.5em}
+\setlength{\parindent}{0pt}
+\usepackage{xcolor}
+\definecolor{shadecolor}{RGB}{245,245,245}
+\renewenvironment{quote}{\begin{list}{}{\leftmargin=1.2em\rightmargin=0.5em}\item\relax\color{darkgray}\small}{\end{list}}
+\usepackage{float}
+\floatplacement{figure}{H}
+\usepackage{caption}
+\captionsetup{font=small,labelformat=empty,justification=centering}
+% Blok teks polos (tanpa bahasa) juga boleh turun baris agar tidak keluar halaman
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines,breakanywhere,fontsize=\small}
+\setlength{\emergencystretch}{3em}
+\sloppy

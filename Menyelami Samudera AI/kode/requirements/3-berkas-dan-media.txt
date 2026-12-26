@@ -1,0 +1,11 @@
+# Membaca berkas, audio, video, dan AI suara (Bab 34, 39)
+# Program tambahan (bukan paket Python): Tesseract OCR + data bahasa "ind", dan ffmpeg
+pypdf
+python-docx
+openpyxl
+python-pptx
+beautifulsoup4
+pillow
+pytesseract
+reportlab
+faster-whisper

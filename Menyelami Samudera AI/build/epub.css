@@ -1,0 +1,24 @@
+body { font-family: serif; line-height: 1.55; }
+h1 { color: #1f3a5f; border-bottom: 2px solid #1f3a5f; padding-bottom: .2em; }
+h2 { color: #1f3a5f; margin-top: 1.6em; }
+h3 { color: #2c5282; }
+pre { background: #f5f5f5; padding: .6em; font-size: .78em; white-space: pre-wrap; word-wrap: break-word; border-left: 3px solid #1f3a5f; }
+code { font-family: monospace; background: #f2f2f2; }
+blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 1em; color: #444; }
+table { border-collapse: collapse; width: 100%; font-size: .85em; margin: 1em 0; }
+th, td { border: 1px solid #bbb; padding: .3em .5em; vertical-align: top; }
+th { background: #e8eef5; }
+img { max-width: 100%; height: auto; display: block; margin: 0.8em auto; }
+figure { margin: 1em 0; text-align: center; }
+figcaption { font-size: .85em; color: #555; font-style: italic; }
+td, th { overflow-wrap: anywhere; }
+/* Layar sempit (HP): semua isi wajib muat, tidak ada yang terpotong */
+pre, pre code, pre > code.sourceCode, code.sourceCode > span {
+  white-space: pre-wrap !important; overflow-wrap: anywhere !important; word-break: break-all !important; }
+pre > code.sourceCode > span { display: inline !important; }
+div.sourceCode { overflow: visible !important; }
+table { table-layout: fixed; width: 100% !important; }
+td, th { overflow-wrap: anywhere; word-break: break-word; hyphens: auto; }
+code { overflow-wrap: anywhere; }
+td code, th code { word-break: break-all; word-wrap: break-word; } h1, h2, h3 { word-wrap: break-word; }
+p code, li code { word-break: break-all; word-wrap: break-word; }

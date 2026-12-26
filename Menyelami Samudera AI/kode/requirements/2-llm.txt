@@ -1,0 +1,16 @@
+# Memakai LLM: Ollama, Hugging Face, prompt, embedding, RAG, agen, MCP, memori, guardrails (Bab 15-26), proyek akhir (Bab 47)
+# Pasang: pip install -r 2-llm.txt   (pasang 1-dasar.txt lebih dulu)
+ollama
+openai
+mcp
+transformers
+datasets
+accelerate
+huggingface_hub
+sentence-transformers
+chromadb
+rank_bm25
+tokenizers<1
+gradio
+fastapi
+uvicorn

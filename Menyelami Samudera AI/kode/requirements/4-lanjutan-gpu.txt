@@ -1,0 +1,14 @@
+# Fine-tuning, modifikasi model, RL, AI generatif, explainable AI, AI di ponsel, keamanan (Bab 27-31, 33, 41, 43, 46). Sebagian besar butuh GPU NVIDIA.
+peft
+trl
+bitsandbytes
+safetensors
+diffusers
+gymnasium
+stable-baselines3
+shap
+ultralytics
+mlflow
+onnx
+onnxruntime
+onnxscript

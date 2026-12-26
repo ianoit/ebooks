@@ -1,0 +1,10 @@
+# Paket inti untuk Bab 3-14 (Python, ML, neural network, PyTorch, computer vision, deret waktu, rekomendasi, Mini-GPT)
+# Pasang: pip install -r 1-dasar.txt
+# PyTorch versi CPU saja (lebih kecil): pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+torch
+jupyter
