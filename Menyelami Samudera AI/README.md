@@ -18,6 +18,8 @@ Setiap konsep dijelaskan dengan analogi, contoh angka yang dihitung langkah demi
 
 ## Daftar bab
 
+- Kata pengantar (termasuk pernyataan bahwa buku ini 100% dibuat dengan AI)
+
 0. Pendahuluan: cara memakai buku ini
 
 **Bagian 1 — Fondasi**
